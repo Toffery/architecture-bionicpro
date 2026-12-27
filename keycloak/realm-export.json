@@ -64,6 +64,7 @@
         "realmRoles": ["administrator"]
       },
       {
+        "id": "fc3b9470-77df-4eb3-a98f-fd2cd0f6d4f6",
         "username": "prothetic1",
         "enabled": true,
         "email": "prothetic1@example.com",
@@ -79,6 +80,7 @@
         "realmRoles": ["prothetic_user"]
       },
       {
+        "id": "4543ebc1-4759-4b6a-b962-262b82a9bfad",
         "username": "prothetic2",
         "enabled": true,
         "email": "prothetic2@example.com",
@@ -94,6 +96,7 @@
         "realmRoles": ["prothetic_user"]
       },
       {
+        "id": "d27dcbf9-7cd9-476a-9dd7-cf2007781db1",
         "username": "prothetic3",
         "enabled": true,
         "email": "prothetic3@example.com",

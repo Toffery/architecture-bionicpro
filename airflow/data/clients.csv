@@ -1,0 +1,4 @@
+client_id,issuer,subject
+1,http://localhost:8080/realms/reports-realm,fc3b9470-77df-4eb3-a98f-fd2cd0f6d4f6
+2,http://localhost:8080/realms/reports-realm,4543ebc1-4759-4b6a-b962-262b82a9bfad
+3,http://localhost:8080/realms/reports-realm,d27dcbf9-7cd9-476a-9dd7-cf2007781db1
